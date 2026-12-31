@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 220" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2a52"/><stop offset=".6" stop-color="#28466f"/><stop offset="1" stop-color="#b07a2a"/></linearGradient>
+<radialGradient id="fire" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffcf5a" stop-opacity=".9"/><stop offset="1" stop-color="#ff8a1f" stop-opacity="0"/></radialGradient>
+<symbol id="p" viewBox="0 0 40 100"><path d="M20 0 L34 38 H26 L38 66 H27 L40 92 H23 V100 H17 V92 H0 L13 66 H2 L14 38 H6 Z"/></symbol></defs>
+<rect width="1600" height="220" fill="url(#dusk)"/>
+<circle cx="1180" cy="168" r="60" fill="#f2a900" opacity=".35"/>
+<path d="M0 170 L160 110 L300 150 L460 90 L620 150 L760 120 L920 160 L1100 100 L1260 150 L1420 110 L1600 150 V220 H0Z" fill="#0f2747" opacity=".85"/>
+<g fill="#071830"><use href="#p" x="980" y="90" width="44" height="120"/><use href="#p" x="1030" y="70" width="54" height="140"/><use href="#p" x="1490" y="80" width="50" height="130"/><use href="#p" x="1540" y="100" width="44" height="110"/></g>
+<path d="M1300 210 L1345 150 L1390 210Z" fill="#0a1f3c"/><path d="M1345 150 L1356 210 H1334Z" fill="#f2a900" opacity=".55"/>
+<circle cx="1440" cy="196" r="38" fill="url(#fire)"/><path d="M1430 210 Q1440 175 1446 200 Q1452 180 1452 210Z" fill="#ffb02e"/>
+<rect y="200" width="1600" height="20" fill="#05122a"/>
+</svg>

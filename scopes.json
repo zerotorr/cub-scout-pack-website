@@ -1,0 +1,21 @@
+{
+  "_note": "Scope registry for subcommittee chairs / event leads. Slug -> tracker category, Library path, playbook file. Mac-authored; deployed to the Pi content root as scopes.json. Hub reads CONTENT_DIR/scopes.json.",
+  "scopes": {
+    "service": {"title": "Service Projects", "tracker_category": "Service", "library_path": "events", "playbook": null, "kind": "standing"},
+    "advancement": {"title": "Advancement", "tracker_category": "Advancement", "library_path": "program", "playbook": null, "kind": "standing"},
+    "training": {"title": "Training", "tracker_category": "Training", "library_path": "program", "playbook": null, "kind": "standing"},
+    "fundraising": {"title": "Fundraising", "tracker_category": "Fundraising", "library_path": "events", "playbook": null, "kind": "standing"},
+    "popcorn": {"title": "Popcorn", "tracker_category": "Popcorn", "library_path": "fundraising/popcorn", "playbook": null, "kind": "standing"},
+    "campout": {"title": "Campouts", "tracker_category": "Campout", "library_path": "events", "playbook": null, "kind": "standing"},
+    "administration": {"title": "Administration", "tracker_category": "Administration", "library_path": "committee-meetings", "playbook": null, "kind": "standing"},
+    "membership": {"title": "Membership", "tracker_category": "Membership", "library_path": "membership", "playbook": null, "kind": "standing"},
+    "program": {"title": "Program", "tracker_category": "Program", "library_path": "events", "playbook": null, "kind": "standing"},
+    "blue-and-gold": {"title": "Blue and Gold", "tracker_category": "Blue and Gold", "library_path": "events/blue-and-gold", "playbook": null, "kind": "standing"},
+    "pinewood-derby": {"title": "Pinewood Derby", "tracker_category": "Pinewood Derby", "library_path": "events/pinewood-derby", "playbook": "playbooks/Pinewood-Derby-Playbook.md", "kind": "event"},
+    "campfire-kickoff": {"title": "Campfire Kickoff", "tracker_category": "Program", "library_path": "events", "playbook": "playbooks/Campfire-Kickoff-Playbook.md", "kind": "event"},
+    "trunk-or-treat": {"title": "Trunk or Treat", "tracker_category": "Fundraising", "library_path": "events", "playbook": null, "kind": "event"},
+    "fall-campout": {"title": "Fall Campout", "tracker_category": "Campout", "library_path": "events", "playbook": null, "kind": "event"},
+    "spring-campout": {"title": "Spring Campout", "tracker_category": "Campout", "library_path": "events", "playbook": null, "kind": "event"},
+    "wolf-den": {"title": "Wolf Den", "tracker_category": "Wolf Den", "library_path": null, "den": "Wolf", "playbook": "handover/Wolf-Den-Transition-Guide.md", "guide_pdf": "handover/Wolf-Den-Transition-Guide.pdf", "kind": "standing"}
+  }
+}

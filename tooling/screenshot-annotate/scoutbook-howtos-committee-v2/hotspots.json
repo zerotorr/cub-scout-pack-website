@@ -1,0 +1,342 @@
+{
+ "notes": "Report Builder (New Report > New Custom Report) opens my.scouting.org/vim2 ... 'We couldn't verify your logon right now (4)' error and no Pack 123 banner - NOT captured. Reports hub lists no saved reports. Permissions Manager is 3 tabs (no per-adult edit dialog); 03 uses View Permission/Position tab. Group/Edit Den button toggles grouping; Add Den dialog used for 07. 05 = Roster > Advancements > To Purchase.",
+ "shots": [
+  {
+   "file": "01-nav-permissions-reports-full.png",
+   "callouts": [
+    {
+     "label": "Currently viewing: Pack 123",
+     "x": 1095,
+     "y": 60,
+     "w": 110,
+     "h": 36
+    },
+    {
+     "label": "Permissions Manager",
+     "x": 0,
+     "y": 510,
+     "w": 133,
+     "h": 40
+    },
+    {
+     "label": "Reports",
+     "x": 0,
+     "y": 361,
+     "w": 133,
+     "h": 32
+    },
+    {
+     "label": "Roster",
+     "x": 0,
+     "y": 168,
+     "w": 133,
+     "h": 32
+    },
+    {
+     "label": "Calendar",
+     "x": 0,
+     "y": 207,
+     "w": 133,
+     "h": 32
+    },
+    {
+     "label": "Messaging",
+     "x": 0,
+     "y": 245,
+     "w": 133,
+     "h": 32
+    },
+    {
+     "label": "Unit Payment Logs",
+     "x": 0,
+     "y": 284,
+     "w": 133,
+     "h": 32
+    }
+   ]
+  },
+  {
+   "file": "02-permissions-manager-full.png",
+   "callouts": [
+    {
+     "label": "Currently viewing: Pack 123",
+     "x": 1095,
+     "y": 60,
+     "w": 110,
+     "h": 36
+    },
+    {
+     "label": "Assign Permission / Assign Position / View Permission/Position tabs",
+     "x": 160,
+     "y": 358,
+     "w": 320,
+     "h": 26
+    },
+    {
+     "label": "Permission section with Name, Position/Roles, checkbox column",
+     "x": 160,
+     "y": 600,
+     "w": 1083,
+     "h": 190
+    }
+   ]
+  },
+  {
+   "file": "03-permissions-detail-full.png",
+   "callouts": [
+    {
+     "label": "Currently viewing: Pack 123",
+     "x": 1095,
+     "y": 60,
+     "w": 110,
+     "h": 36
+    },
+    {
+     "label": "View Permission/Position tab (read-only matrix)",
+     "x": 345,
+     "y": 358,
+     "w": 130,
+     "h": 26
+    },
+    {
+     "label": "Adult rows with permissions columns (Unit Member row)",
+     "x": 645,
+     "y": 445,
+     "w": 625,
+     "h": 340
+    }
+   ]
+  },
+  {
+   "file": "04-reports-hub-full.png",
+   "callouts": [
+    {
+     "label": "Currently viewing: Pack 123",
+     "x": 1095,
+     "y": 60,
+     "w": 110,
+     "h": 36
+    },
+    {
+     "label": "Unit Reports / Custom Reports / Purchase History tabs",
+     "x": 160,
+     "y": 124,
+     "w": 250,
+     "h": 26
+    },
+    {
+     "label": "New Report button",
+     "x": 1146,
+     "y": 168,
+     "w": 92,
+     "h": 26
+    },
+    {
+     "label": "Report Permissions Guide",
+     "x": 1106,
+     "y": 124,
+     "w": 138,
+     "h": 26
+    }
+   ]
+  },
+  {
+   "file": "05-advancement-or-po-report-full.png",
+   "callouts": [
+    {
+     "label": "Currently viewing: Pack 123",
+     "x": 1095,
+     "y": 60,
+     "w": 110,
+     "h": 36
+    },
+    {
+     "label": "Advancements sub-tabs (To Purchase selected)",
+     "x": 157,
+     "y": 368,
+     "w": 367,
+     "h": 24
+    },
+    {
+     "label": "Purchase order #1114575 status Open (View Order / Close Order - do not click Close)",
+     "x": 157,
+     "y": 693,
+     "w": 1089,
+     "h": 78
+    },
+    {
+     "label": "Step 1 Add items to order",
+     "x": 157,
+     "y": 425,
+     "w": 1089,
+     "h": 175
+    }
+   ]
+  },
+  {
+   "file": "06-roster-group-by-dens-full.png",
+   "callouts": [
+    {
+     "label": "Currently viewing: Pack 123",
+     "x": 1095,
+     "y": 60,
+     "w": 110,
+     "h": 36
+    },
+    {
+     "label": "Show Roster filter panel",
+     "x": 144,
+     "y": 430,
+     "w": 1115,
+     "h": 270
+    },
+    {
+     "label": "Group By Dens checkbox",
+     "x": 786,
+     "y": 478,
+     "w": 100,
+     "h": 20
+    },
+    {
+     "label": "Den checklist",
+     "x": 786,
+     "y": 525,
+     "w": 150,
+     "h": 140
+    }
+   ]
+  },
+  {
+   "file": "07-add-or-edit-den-full.png",
+   "callouts": [
+    {
+     "label": "Currently viewing: Pack 123",
+     "x": 1095,
+     "y": 60,
+     "w": 110,
+     "h": 36
+    },
+    {
+     "label": "Add Den dialog (close with X, do not save)",
+     "x": 370,
+     "y": 125,
+     "w": 533,
+     "h": 675
+    },
+    {
+     "label": "Close X",
+     "x": 874,
+     "y": 134,
+     "w": 20,
+     "h": 20
+    },
+    {
+     "label": "Den Number/Name and Den Level",
+     "x": 386,
+     "y": 178,
+     "w": 230,
+     "h": 100
+    }
+   ]
+  },
+  {
+   "file": "08-calendar-full.png",
+   "callouts": [
+    {
+     "label": "Currently viewing: Pack 123",
+     "x": 1095,
+     "y": 60,
+     "w": 110,
+     "h": 36
+    },
+    {
+     "label": "Month/Week/Grid/List toggle",
+     "x": 959,
+     "y": 128,
+     "w": 188,
+     "h": 30
+    },
+    {
+     "label": "Calendar grid",
+     "x": 144,
+     "y": 205,
+     "w": 834,
+     "h": 595
+    },
+    {
+     "label": "Add event (+) - do not click",
+     "x": 1231,
+     "y": 114,
+     "w": 28,
+     "h": 28
+    }
+   ]
+  },
+  {
+   "file": "09-messaging-full.png",
+   "callouts": [
+    {
+     "label": "Currently viewing: Pack 123",
+     "x": 1095,
+     "y": 60,
+     "w": 110,
+     "h": 36
+    },
+    {
+     "label": "Recipients / BCC Recipients buttons",
+     "x": 1132,
+     "y": 209,
+     "w": 114,
+     "h": 100
+    },
+    {
+     "label": "Subject and Add Files",
+     "x": 157,
+     "y": 331,
+     "w": 1089,
+     "h": 28
+    },
+    {
+     "label": "Message body editor",
+     "x": 157,
+     "y": 380,
+     "w": 1089,
+     "h": 310
+    }
+   ]
+  },
+  {
+   "file": "10-unit-payment-logs-full.png",
+   "callouts": [
+    {
+     "label": "Currently viewing: Pack 123",
+     "x": 1095,
+     "y": 60,
+     "w": 110,
+     "h": 36
+    },
+    {
+     "label": "Summary balances",
+     "x": 150,
+     "y": 115,
+     "w": 905,
+     "h": 100
+    },
+    {
+     "label": "Record Unit Transaction - do not click",
+     "x": 1081,
+     "y": 219,
+     "w": 150,
+     "h": 28
+    },
+    {
+     "label": "Pack Roster / Unit Transactions / Search Transactions tabs",
+     "x": 154,
+     "y": 285,
+     "w": 265,
+     "h": 22
+    }
+   ]
+  }
+ ]
+}

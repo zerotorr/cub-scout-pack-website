@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<!--
+## STYLE RULES
+
+These rules apply to every official committee minutes document (Markdown and HTML). Preparers and any automated summary must follow them. They are for preparers only; do not print this section in the published minutes.
+
+(a) Use the 21 September 2026 Copilot/Word structure and formal prose: a header block with Unit, Date/Time, and Format, then sections 1. Attendance through 10. Formal Closeout. Write in formal prose. Dates use day-month-year form (for example, 16 November 2026).
+
+(b) Never mention the recording method or audio issues (no Voice Memos, recording comparisons, transcript timestamps, muffled audio, or “not audible”). Chronological headings in Section 7 use meeting times (for example, 8:25 PM) or the topic only, never “Transcript 1:25.”
+
+(c) Never show the behind-the-scenes process (exports, CSVs, feeds, cross-checks, spelling fixes, or “printed agenda versus spoken”). State facts plainly, for example: “As of 17 November 2026, my.Scouting shows Safeguarding Youth current for all 25 registered adults….” Use correct spellings silently.
+
+(d) Never map first names to leaders on a guess, since they may be parents. If a last name was not given, say “parents Chris and Joel (last names not recorded)” or the equivalent.
+
+(e) Record decisions the committee actually made, even if informal (for example, leader reimbursement stays status quo).
+
+(f) Never embed or link source material (agenda photos, screenshots, raw transcripts) in the minutes; use it only as context.
+
+(g) Future meetings publish into a `YYYY-MM-DD-committee-meeting/` subfolder under the program-year folder (for example, `committee-meetings/SY26-27/2026-11-16-committee-meeting/`). Put the minutes `.md` and `.html`, the meeting recording, and transcripts in that subfolder. Keep agenda photos and other source material internal and unlinked (not in the published minutes, and not listed as library documents for the committee). Detailed preparation notes belong in an internal file, not in the published minutes.
+
+Publish the Markdown and the matching HTML into committee-meetings/<SY>/YYYY-MM-DD-committee-meeting/. Do not embed or link agenda photos, screenshots, or raw transcripts.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pack 123 Committee Meeting Minutes — [D Month YYYY]</title>
+<style>
+:root {
+  --navy: #06142A;
+  --navy-mid: #0C2340;
+  --gold: #F2A900;
+  --gold-soft: #F8E6B0;
+  --cream: #F7F3EA;
+  --ink: #1A1A1A;
+  --muted: #4A5563;
+  --rule: #D6CBB4;
+  --row: #F3EEE3;
+  --card: #fff;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--cream);
+  font-family: Lato, "Segoe UI", Calibri, "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+.page { max-width: 960px; margin: 0 auto; padding: 0 1.15rem 3rem; }
+header.banner {
+  background: var(--navy);
+  color: #fff;
+  text-align: center;
+  padding: 0 0 1.2rem;
+  margin: 0 0 1.4rem;
+  border-bottom: 6px solid var(--gold);
+}
+header.banner img { display: block; width: 100%; max-width: 960px; height: auto; max-height: 240px; object-fit: contain; margin: 0 auto; }
+header.banner h1 {
+  font-family: Cinzel, Palatino, "Palatino Linotype", "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 1.62rem;
+  letter-spacing: .04em;
+  margin: 1rem 1rem .2rem;
+  color: #fff;
+}
+header.banner .sub { color: var(--gold-soft); margin: 0 1rem .15rem; font-size: 1.02rem; }
+header.banner .meta { color: #d9e2ef; font-size: .92rem; margin: .1rem 1rem 0; }
+.meta-card, .card, nav.toc {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 1rem 1.15rem 1.05rem;
+  margin: 0 0 1.15rem;
+  box-shadow: 0 1px 2px rgba(6,20,42,.04);
+}
+.meta-card dl { display: grid; grid-template-columns: 11rem 1fr; gap: .35rem 1rem; margin: 0; }
+.meta-card dt { font-weight: 700; color: var(--navy); font-family: Cinzel, Palatino, serif; font-size: .92rem; }
+.meta-card dd { margin: 0; }
+nav.toc { border-left: 6px solid var(--gold); }
+nav.toc strong { font-family: Cinzel, Palatino, serif; color: var(--navy); }
+nav.toc ul { margin: .4rem 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+nav.toc a { color: var(--navy-mid); text-decoration: none; font-size: .95rem; }
+nav.toc a:hover, nav.toc a:focus { color: #8A6A00; text-decoration: underline; }
+h2 {
+  font-family: Cinzel, Palatino, "Times New Roman", serif;
+  color: var(--navy);
+  font-size: 1.28rem;
+  letter-spacing: .03em;
+  margin: 0 0 .7rem;
+  padding-bottom: .3rem;
+  border-bottom: 2px solid var(--gold);
+}
+h3 {
+  font-family: Cinzel, Palatino, "Times New Roman", serif;
+  color: var(--navy-mid);
+  font-size: 1.05rem;
+  margin: 1.2rem 0 .4rem;
+}
+p { margin: .5rem 0; }
+ul, ol { margin: .35rem 0 .65rem; padding-left: 1.25rem; }
+li { margin: .22rem 0; }
+a { color: #0C3A75; }
+code { font-size: .92em; }
+.agenda-photos { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin: .8rem 0 .3rem; }
+.agenda-photos figure, figure.agenda { margin: 0; }
+.agenda-photos img, figure.agenda img { width: 100%; height: auto; border: 1px solid var(--rule); background: #fff; }
+.agenda-photos figcaption, figure.agenda figcaption { font-size: .82rem; color: var(--muted); text-align: center; margin-top: .25rem; }
+.attendees-line { background: var(--cream); border-left: 4px solid var(--gold); padding: .65rem .85rem; }
+/* Decision callout */
+section.decisions {
+  background: linear-gradient(180deg, #FFF9E8 0%, #fff 42%);
+  border: 1px solid #E0C56A;
+  border-left: 7px solid var(--gold);
+}
+section.decisions h2 { color: var(--navy); }
+section.decisions ul { margin-top: .2rem; }
+section.decisions li { margin: .4rem 0; }
+.callout-label {
+  display: inline-block;
+  background: var(--navy);
+  color: var(--gold);
+  font-family: Cinzel, Palatino, serif;
+  font-size: .78rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  padding: .2rem .55rem;
+  margin-bottom: .45rem;
+}
+.wrap { overflow-x: auto; margin: .55rem 0 .2rem; }
+table { width: 100%; border-collapse: collapse; background: #fff; font-size: .95rem; min-width: 520px; }
+th, td { border: 1px solid #C9BFA8; padding: .5rem .65rem; text-align: left; vertical-align: top; }
+th { background: var(--navy); color: #fff; font-family: Cinzel, Palatino, serif; font-weight: 600; letter-spacing: .02em; }
+tbody tr:nth-child(even) { background: var(--row); }
+section.dates table th:first-child, section.actions table th:first-child { min-width: 11rem; }
+.chrono-item {
+  background: var(--cream);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--navy);
+  padding: .65rem .85rem;
+  margin: .7rem 0;
+}
+.chrono-item .chrono-lead { margin-top: 0; }
+.muted { color: var(--muted); }
+footer {
+  margin-top: 1.2rem;
+  padding-top: .9rem;
+  border-top: 2px solid var(--navy);
+  font-size: .88rem;
+  color: var(--muted);
+}
+footer strong { color: var(--navy); }
+.print-only { display: none; }
+@media (max-width: 720px) {
+  .page { padding: 0 .8rem 2.2rem; }
+  header.banner h1 { font-size: 1.25rem; }
+  .agenda-photos { grid-template-columns: 1fr; }
+  .meta-card dl { grid-template-columns: 1fr; gap: .1rem .5rem; }
+  .meta-card dt { margin-top: .35rem; }
+  nav.toc ul { flex-direction: column; gap: .2rem; }
+  body { font-size: 15.5px; }
+}
+@media print {
+  body { background: #fff; color: #000; font-size: 11pt; }
+  .page { max-width: none; padding: 0; }
+  header.banner, .meta-card, .card, nav.toc, section.decisions, .chrono-item {
+    box-shadow: none;
+    break-inside: avoid;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  nav.toc { break-after: avoid; }
+  h2, h3 { break-after: avoid; }
+  table { min-width: 0; font-size: 9.5pt; }
+  tr, img, .chrono-item { break-inside: avoid; }
+  a { color: inherit; text-decoration: none; }
+  .print-only { display: block; }
+  footer { break-inside: avoid; }
+  .agenda-photos { grid-template-columns: 1fr 1fr; }
+}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="banner">
+  <img src="/pack123/theme/pack123-banner-bob.gif" width="600" height="240" alt="Pack 123 Cub Scouts — Example Community, Example State">
+  <h1>Committee Meeting Minutes</h1>
+  <p class="sub">[Weekday, D Month YYYY] · [time], America/New_York</p>
+  <p class="meta">[Location] · Next meeting: [date, time]</p>
+</header>
+<div class="page">
+<nav class="toc" aria-label="Contents">
+  <strong>In these minutes</strong>
+  <ul>
+    <li><a href="#header">Header</a></li>
+    <li><a href="#1-attendance">1. Attendance</a></li>
+    <li><a href="#2-meeting-summary">2. Meeting Summary</a></li>
+    <li><a href="#3-decisions-and-agreements">3. Decisions</a></li>
+    <li><a href="#4-agenda-notes">4. Agenda Notes</a></li>
+    <li><a href="#5-upcoming-dates">5. Upcoming Dates</a></li>
+    <li><a href="#6-open-items-for-next-committee-review">6. Open Items</a></li>
+    <li><a href="#7-chronological-minutes">7. Chronological Minutes</a></li>
+    <li><a href="#8-after-action-reviews-for-completed-events">8. After-Action Reviews</a></li>
+    <li><a href="#9-action-items">9. Action Items</a></li>
+    <li><a href="#10-formal-closeout">10. Closeout</a></li>
+    <li><a href="[markdown-library-url]">Markdown source</a></li>
+  </ul>
+</nav>
+
+<section class="meta-card" id="header">
+  <dl>
+    <dt>Unit</dt><dd>Cub Scout Pack 123, Example Community, Example State</dd>
+    <dt>Date/Time</dt><dd>[D Month YYYY, time, America/New_York]</dd>
+    <dt>Format</dt><dd>Committee meeting, held at [location].</dd>
+  </dl>
+</section>
+
+<section class="card section-card" id="1-attendance">
+  <h2>1. Attendance</h2>
+  <p class="attendees-line"><strong>Attendees:</strong> [official names].</p>
+</section>
+
+<section class="card section-card" id="2-meeting-summary">
+  <h2>2. Meeting Summary</h2>
+  <p>[Formal prose summary of the whole meeting. Use day-month-year dates.]</p>
+</section>
+
+<section class="card section-card decisions" id="3-decisions-and-agreements">
+  <div class="callout-label">Decisions</div>
+  <h2>3. Decisions and Agreements</h2>
+  <ul>
+    <li>[Decision, with enough context to stand alone.]</li>
+  </ul>
+</section>
+
+<section class="card section-card" id="4-agenda-notes">
+  <h2>4. Agenda Notes</h2>
+  <h3>4.1 [First agenda item]</h3>
+  <p>[Formal prose.]</p>
+</section>
+
+<section class="card section-card dates" id="5-upcoming-dates">
+  <h2>5. Upcoming Dates</h2>
+  <div class="wrap">
+    <table>
+      <thead><tr><th>Date</th><th>Event / deadline</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>[Day, D Month YYYY, time]</td><td>[Event]</td><td>[Notes]</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card section-card" id="6-open-items-for-next-committee-review">
+  <h2>6. Open Items for Next Committee Review</h2>
+  <ul>
+    <li>[Open item.]</li>
+  </ul>
+</section>
+
+<!-- Template rule: minutes never discuss how the meeting was recorded or audio issues. Section 7 headings use meeting times or the topic only, not transcript timestamps. -->
+<section class="card section-card chrono" id="7-chronological-minutes">
+  <h2>7. Chronological Minutes</h2>
+  <div class="chrono-item">
+    <p class="chrono-lead"><strong>[Topic].</strong> [Narrative.]</p>
+    <p><strong>Discussion:</strong> [What was said.]</p>
+    <p><strong>Resolution:</strong> [What was decided, or that the item remains open.]</p>
+  </div>
+</section>
+
+<section class="card section-card" id="8-after-action-reviews-for-completed-events">
+  <h2>8. After-Action Reviews for Completed Events</h2>
+  <h3>8.1 [Completed event]</h3>
+  <p>[What was reported, and any follow-up.]</p>
+</section>
+
+<section class="card section-card actions" id="9-action-items">
+  <h2>9. Action Items</h2>
+  <div class="wrap">
+    <table>
+      <thead><tr><th>Action item</th><th>Owner</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>[Action]</td><td>[Owner]</td><td>[Due date or context]</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card section-card" id="10-formal-closeout">
+  <h2>10. Formal Closeout</h2>
+  <p><strong>Adjournment:</strong> [When and how the meeting concluded.]</p>
+  <p><strong>Action follow-up:</strong> Open due-outs remain captured in Section 9 and should be reviewed at the next committee meeting, or sooner by the responsible owners before their listed deadlines.</p>
+  <p><strong>Minutes prepared for:</strong> committee review.</p>
+  <p><strong>Approval status:</strong> Draft minutes prepared for committee review and approval.</p>
+</section>
+
+
+<footer>
+  <p class="print-only">Pack 123 Committee Meeting Minutes — [D Month YYYY] — example.org</p>
+  <p><strong>Source of record:</strong> the Markdown file in the meeting folder <code>committee-meetings/&lt;SY&gt;/YYYY-MM-DD-committee-meeting/</code>. This page is a formatted presentation of that file.</p>
+</footer>
+</div>
+</body>
+</html>

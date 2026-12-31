@@ -1,0 +1,15 @@
+{
+  "feeds": [
+    {
+      "name": "Pack Calendar",
+      "url": "https://example.com/calendar/pack.ics",
+      "public": true
+    },
+    {
+      "name": "Leader Calendar",
+      "url": "https://example.com/calendar/leaders.ics",
+      "public": false
+    }
+  ],
+  "timezone": "America/New_York"
+}
